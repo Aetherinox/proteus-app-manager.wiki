@@ -42,6 +42,16 @@ The following packages are included with the ZorinOS App Manager:
 - [Ziet Cron Manager](https://github.com/loimu/zeit)
 - [ZorinOS Pro: Layouts](#zorinos-pro-layouts)
 
+<br />
+
+---
+
+<br />
+
+## Swizzin
+Out of box, [Swizzin](https://swizzin.ltd/) does not support ZorinOS. It typically required downloading the Swizzin setup file and manually modifying the script to allow Zorin to be installed.
+
+The ZorinOS App Manager now includes a customized installation of Swizzin which does all of the work for you. Once selected, the manager will grab the latest version of the Swizzin installation script and make the proper edits. After all required dependencies are installed, it will then activate the GUI wizard for Swizzin which is where you will setup your name, password, and the packages you wish to install.
 
 <br />
 
