@@ -28,19 +28,20 @@ The following packages are included with the ZorinOS App Manager:
 - Pihole
 - reprepro (Apt on Github)
 - RPM Package Manager
-- Seahorse + seahorse-nautilus
-- Snapd
-- Swizzin
-- System Monitor
-- Teamviewer
-- Tree
-- Unrar
-- Visual Studio Code (Stable)
-- Visual Studio Code (Insiders)
-- wxHexEditor
-- YAD (Yet Another Dialog)
-- Ziet Cron Manager
+- [Seahorse + seahorse-nautilus](https://github.com/GNOME/seahorse)
+- [Snapd](https://github.com/snapcore/snapd)
+- [Swizzin](https://github.com/swizzin/swizzin)
+- [System Monitor | Multiload Indicator](https://launchpad.net/indicator-multiload)
+- [Teamviewer](https://www.teamviewer.com/en-us/download/linux/)
+- [Tree](https://packages.ubuntu.com/search?keywords=tree)
+- [Unrar](https://packages.ubuntu.com/search?keywords=unrar)
+- [Visual Studio Code (Stable))](https://code.visualstudio.com/)
+- [Visual Studio Code (Insiders))](https://code.visualstudio.com/insiders/)
+- [wxHexEditor)](https://github.com/EUA/wxHexEditor)
+- [YAD (Yet Another Dialog)](https://github.com/v1cont/yad)
+- [Ziet Cron Manager](https://github.com/loimu/zeit)
 - [ZorinOS Pro: Layouts](#zorinos-pro-layouts)
+
 
 <br />
 
