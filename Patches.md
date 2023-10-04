@@ -1,5 +1,5 @@
-## Tweaks & Actions
-The following tweaks / actions are included with the ZorinOS App Manager:
+## Patches
+The following patches are included with the ZorinOS App Manager:
 
 <br />
 
