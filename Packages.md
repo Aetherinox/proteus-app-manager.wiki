@@ -55,6 +55,10 @@ The ZorinOS App Manager now includes a customized installation of Swizzin which 
 
 <br />
 
+<p align="center"><img style="width: 100%;text-align: center;" src="images/packages/swizzin/1.gif"></p>
+
+<br />
+
 ---
 
 <br />
