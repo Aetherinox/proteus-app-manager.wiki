@@ -40,7 +40,7 @@ The following packages are included with the ZorinOS App Manager:
 - wxHexEditor
 - YAD (Yet Another Dialog)
 - Ziet Cron Manager
-- ZorinOS Pro: Layouts
+- [ZorinOS Pro: Layouts](#zorinos-pro-layouts)
 
 <br />
 
