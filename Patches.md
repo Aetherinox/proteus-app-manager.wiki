@@ -179,10 +179,8 @@ From the list of options available, select `Patch: VBox Additions`
 
 <br />
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/4.gif"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/5.gif"></p>
 
 <br />
 
 Once the patch has been applied, reboot the system and you should no longer have the delayed boot issue.
-
-<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/5.gif"></p>
