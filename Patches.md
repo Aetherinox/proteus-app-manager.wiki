@@ -5,6 +5,7 @@ The following patches are included with the ZorinOS App Manager:
 
 - [Path in File Explorer](#path-in-file-explorer)
 - [Netplan Config](#netplan-config)
+- [Update Host File](#update-host-file)
 - [Virtualbox Guest Additions Patch](#virtualbox-guest-additions-patch)
 
 <br />
@@ -72,6 +73,35 @@ netplan_dns_2=149.112.112.112
 ```
 
 Read the comments provided in the `setup.sh` file near the above settings if you wish to change the DNS servers being used to another service such as Cloudflare or Google. The DNS IP addresses are provided in the installer file.
+
+<br />
+<br />
+
+---
+
+<br />
+<br />
+
+## Update Host File
+This patch will modify your device's `/etc/hosts` file and add new entries based on the values specified in the config. This is useful for users who are using their machine as a host for programss like Pihole or for being able to give devices alternative host aliases.
+
+To modify the default values, open the `setup.sh` file and locate:
+
+```bash
+hosts="
+127.0.0.5\tdevice.name.domain
+127.0.0.6\tdevice.name.domain
+127.0.0.7\tdevice.name.domain
+"
+```
+
+Ensure you leave the `\t` escape in place, as it represents a `[TAB]` that will be inserted into the file when the patch is ran. If you open your `/etc/hosts` file after the patch is complete, you will see the following:
+
+```
+127.0.0.5    device.name.domain
+127.0.0.6    device.name.domain
+127.0.0.7    device.name.domain
+```
 
 <br />
 <br />
