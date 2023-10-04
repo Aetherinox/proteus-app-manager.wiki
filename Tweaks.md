@@ -6,9 +6,31 @@ The following tweaks / actions are included with the ZorinOS App Manager:
 - [Virtualbox Guest Additions Patch](#Virtualbox-Guest-Additions-Patch)
 
 <br />
+<br />
 
 ---
 
+<br />
+<br />
+
+## Path in File Explorer
+This option will modify your `File Browser` to display the full path to your current folder, instead of selectable segments.
+
+Original Version
+
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Path-in-File-Explorer/1.gif"></p>
+
+Patched Version
+
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Path-in-File-Explorer/2.gif"></p>
+
+
+<br />
+<br />
+
+---
+
+<br />
 <br />
 
 ## Virtualbox Guest Additions Patch
@@ -23,7 +45,7 @@ Users who install the `Oracle VirtualBox Guest Additions` CD image will notice t
 
 <br />
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/1.png"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/1.png"></p>
 
 <br />
 <br />
@@ -43,7 +65,7 @@ dpkg -l | grep virtual
 
 Which will display the following:
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/2.png"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/2.png"></p>
 
 <br />
 
@@ -53,7 +75,7 @@ When you first mount the `Oracle VirtualBox Guest Additions` image, you are give
 
 <br />
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/3.png"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/3.png"></p>
 
 <br />
 
@@ -61,7 +83,7 @@ Once your terminal opens and executes a few tasks, you will see a message simila
 
 <br />
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/4.png"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/4.png"></p>
 
 <br />
 
@@ -79,10 +101,10 @@ From the list of options available, select `Patch: VBox Additions`
 
 <br />
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/4.gif"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/4.gif"></p>
 
 <br />
 
 Once the patch has been applied, reboot the system and you should no longer have the delayed boot issue.
 
-<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/5.gif"></p>
+<p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Virtualbox-Guest-Additions/5.gif"></p>
