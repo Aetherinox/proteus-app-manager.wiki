@@ -1,4 +1,4 @@
-## Package Summary
+## Summary List
 The following packages are included with the ZorinOS App Manager:
 
 <br />
