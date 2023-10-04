@@ -4,6 +4,7 @@ The following patches are included with the ZorinOS App Manager:
 <br />
 
 - [Path in File Explorer](#path-in-file-explorer)
+- [Netplan Config](#netplan-config)
 - [Virtualbox Guest Additions Patch](#virtualbox-guest-additions-patch)
 
 <br />
@@ -25,6 +26,52 @@ Patched Version
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/patches/Path-in-File-Explorer/2.gif"></p>
 
+---
+
+<br />
+<br />
+
+## Netplan Config
+This patch installs a netplan template on your device by creating a new file located in `/etc/netplan/50-cloud-init.yaml`.
+
+The template consists of the following:
+```yml
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    ${netplan_adapt_old}:
+      dhcp4: no
+      addresses:
+        - ${netplan_ip_static}
+      gateway4: ${netplan_ip_gateway}
+      match:
+          macaddress: ${netplan_macaddr}
+      set-name: ${netplan_adapt_new}
+      nameservers:
+          addresses:
+              - ${netplan_dns_1}
+              - ${netplan_dns_2}
+```
+
+The following values will be injected:
+- Primary network adapter will be renamed to `eth0`
+- Static IP address assigned to network adapter
+- DNS addresses will be changed to Quad9's DNS
+
+To edit the values that are added to the template, open the `setup.sh` file and locate the following settings:
+```bash
+netplan_adapt_old=enp0s3
+netplan_adapt_new=eth0
+
+netplan_ip_static=192.168.0.10/24
+netplan_ip_gateway=192.168.0.1
+
+netplan_dns_1=9.9.9.9
+netplan_dns_2=149.112.112.112
+```
+
+Read the comments provided in the `setup.sh` file near the above settings if you wish to change the DNS servers being used to another service such as Cloudflare or Google. The DNS IP addresses are provided in the installer file.
 
 <br />
 <br />
