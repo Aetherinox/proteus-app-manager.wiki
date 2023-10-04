@@ -83,7 +83,7 @@ Read the comments provided in the `setup.sh` file near the above settings if you
 <br />
 
 ## Update Host File
-This patch will modify your device's `/etc/hosts` file and add new entries based on the values specified in the config. This is useful for users who are using their machine as a host for programss like Pihole or for being able to give devices alternative host aliases.
+This patch will modify your device's `/etc/hosts` file and add new entries based on the values specified in the config. This is useful for users who are using their machine as a host for programs like Pihole or for being able to give devices alternative host aliases.
 
 To modify the default values, open the `setup.sh` file and locate:
 
