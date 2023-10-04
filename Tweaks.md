@@ -84,3 +84,5 @@ From the list of options available, select `Patch: VBox Additions`
 <br />
 
 Once the patch has been applied, reboot the system and you should no longer have the delayed boot issue.
+
+<p align="center"><img style="width: 75%;text-align: center;" src="images/tweaks/5.gif"></p>
