@@ -1,4 +1,4 @@
-## Patches
+## Summary List
 The following patches are included with the ZorinOS App Manager:
 
 <br />
