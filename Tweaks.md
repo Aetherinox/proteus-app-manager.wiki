@@ -3,8 +3,8 @@ The following tweaks / actions are included with the ZorinOS App Manager:
 
 <br />
 
-- [Path in File Explorer](#Path-in-File-Explore)
-- [Virtualbox Guest Additions Patch](#Virtualbox-Guest-Additions-Patch)
+- [Path in File Explorer](#path-in-file-explorer)
+- [Virtualbox Guest Additions Patch](#virtualbox-guest-additions-patch)
 
 <br />
 <br />
