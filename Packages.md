@@ -25,11 +25,12 @@ The following packages are included with the ZorinOS App Manager:
 - net-tools
 - ocs-url
 - Pacman Package Management
-- Pihole
-- reprepro (Apt on Github)
-- RPM Package Manager
+- [Pihole](https://github.com/pi-hole/pi-hole/#one-step-automated-install)
+- [reprepro (Apt on Github)](https://github.com/ionos-cloud/reprepro)
+- [RPM Package Manager](https://packages.ubuntu.com/focal/rpm)
 - [Seahorse + seahorse-nautilus](https://github.com/GNOME/seahorse)
 - [Snapd](https://github.com/snapcore/snapd)
+- [Surfshark](https://surfshark.com/download/linux)
 - [Swizzin](https://github.com/swizzin/swizzin)
 - [System Monitor | Multiload Indicator](https://launchpad.net/indicator-multiload)
 - [Teamviewer](https://www.teamviewer.com/en-us/download/linux/)
