@@ -1,1 +1,2 @@
 - [Zorin Apt Repo](https://github.com/Aetherinox/zorin-apt-repo)
+- [Download ZorinOS](https://zorin.com/os/download/)
