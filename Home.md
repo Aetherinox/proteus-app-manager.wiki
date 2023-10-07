@@ -1,6 +1,6 @@
 # ZorinOS App Manager
 
-![GitHub release](https://img.shields.io/github/v/release/Aetherinox/zorin-app-manager?label=version) ![GitHub Release Date - Published_At](https://img.shields.io/github/release-date/Aetherinox/zorin-app-manager?label=release&color=eb1a58) ![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/zorin-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/zorin-app-manager?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/zorin-app-manager?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20Here%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Download)](https://github.com/Aetherinox/zorin-app-manager/)
+![GitHub release](https://img.shields.io/github/v/release/Aetherinox/zorin-app-manager?label=version) ![GitHub Release Date - Published_At](https://img.shields.io/github/release-date/Aetherinox/zorin-app-manager?label=release&color=eb1a58) ![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/zorin-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/zorin-app-manager?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/zorin-app-manager?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20Here%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Download)](https://github.com/Aetherinox/zorin-app-manager/releases/)
 
 <br />
 <br />
