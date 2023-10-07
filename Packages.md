@@ -39,7 +39,7 @@ The following packages are included with the ZorinOS App Manager:
 | [Swizzin](https://github.com/swizzin/swizzin)                                         | Modular seedbox solution (torrents) 15+ apps bundled  |
 | [System Monitor / Multiload Indicator](https://launchpad.net/indicator-multiload)     | Monitor CPU, Memory, Network stats in widget  |
 | [Teamviewer](https://www.teamviewer.com/en-us/download/linux/)                        | Remote desktop application |
-| [Tree](https://packages.ubuntu.com/search?keywords=tree)                              | View files in tree format  |
+| [Tree](https://packages.ubuntu.com/search?keywords=tree)                              | View files in tree-like ASCII structure  |
 | [Unrar](https://packages.ubuntu.com/search?keywords=unrar)                            | Manage rar files / extraction |
 | [Visual Studio Code (Stable))](https://code.visualstudio.com/)                        | IDE for developers / source-code editor (Stable) |
 | [Visual Studio Code (Insiders))](https://code.visualstudio.com/insiders/)             | IDE for developers / source-code editor (Testing) |
