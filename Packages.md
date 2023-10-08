@@ -23,6 +23,7 @@ The following packages are included with the ZorinOS App Manager:
 | [Gnome Extension: Internet Speed Monitor](https://launchpad.net/indicator-multiload)  | Monitor network traffic as widget |
 | [gPick (Color Picker)](https://github.com/thezbyg/gpick)                              | Color picker |
 | [Kooha](https://github.com/SeaDve/Kooha)                                              | Screen recorder |
+| [lintian](https://wiki.debian.org/Teams/Lintian)                                      | Package checker for creating Debian packages  |
 | [members](https://packages.ubuntu.com/search?keywords=members)                        | Tool for displaying the users of a group |
 | [mlocate](https://github.com/msekletar/mlocate)                                       | Find files on your computer  |
 | [neofetch](https://github.com/dylanaraps/neofetch)                                    | Command-line system information tool  |
