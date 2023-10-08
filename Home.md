@@ -1,6 +1,6 @@
 # Zorin App Manager
 
-![GitHub release](https://img.shields.io/github/v/release/Aetherinox/zorin-app-manager?label=version) ![GitHub Release Date - Published_At](https://img.shields.io/github/release-date/Aetherinox/zorin-app-manager?label=release&color=eb1a58) ![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/zorin-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/zorin-app-manager?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/zorin-app-manager?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20Here%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Download)](https://github.com/Aetherinox/zorin-app-manager/releases/)
+![GitHub release](https://img.shields.io/github/v/tag/Aetherinox/zorin-app-manager?logo=GitHub&label=version&color=ba5225) ![GitHub Release Date - Published_At](https://img.shields.io/github/release-date-pre/Aetherinox/zorin-app-manager?color=eb1a58) ![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/zorin-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/zorin-app-manager?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/zorin-app-manager?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20Here%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Download)](https://github.com/Aetherinox/zorin-app-manager/releases/)
 
 <br />
 <br />
@@ -18,7 +18,7 @@ If you need a one-stop interface for installing your most needed programs, give 
 <br />
 
 # Zorin Apt Repo
-![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/zorin-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/zorin-apt-repo?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/zorin-apt-repo?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20View%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Repo)](https://github.com/Aetherinox/zorin-apt-repo/)
+![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/zorin-apt-repo?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/zorin-apt-repo?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20View%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Repo)](https://github.com/Aetherinox/zorin-apt-repo/)
 
 <br />
 <br />
