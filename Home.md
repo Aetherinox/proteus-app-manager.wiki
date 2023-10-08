@@ -24,26 +24,21 @@ If you need a one-stop interface for installing your most needed programs, give 
 <br />
 
 ## Add Repo To Sources
-If you wish to add the Zorin repo to your computer's repository / `/etc/apt/sources.list` file:
+If you wish to add the Zorin repo to your list of sources, the command below will create a new file located at `/etc/apt/sources.list.d/aetherinox-zorin-apt-repo-archive.list`
 
 <br />
 
+Open `Terminal`` and add the GPG key for the developer to your keyring
+```bash
+wget -qO - https://github.com/Aetherinox.gpg | sudo gpg --dearmor -o /usr/share/keyrings/aetherinox-zorin-apt-repo-archive.gpg
+```
+
 Copy the command below into your `Terminal`:
 ```shell
-sudo add-apt-repository -y "deb [arch=amd64] https://raw.githubusercontent.com/Aetherinox/zorin-apt-repo/master focal main"
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/aetherinox-zorin-apt-repo-archive.gpg] https://raw.githubusercontent.com/Aetherinox/zorin-apt-repo/master $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/aetherinox-zorin-apt-repo-archive.list
 ```
-
-Change `amd64` to your device's architecture with any of the following:
-- `amd64`
-- `arm64`
-- `i386`
 
 Be aware that most packages hosted in this repo are for `amd64`, so your desired package may not be available if you're running any other.
-
-You can view what architecture your device is on by executing the following command in `Terminal`:
-```shell
-dpkg --print-architecture
-```
 
 <br />
 
