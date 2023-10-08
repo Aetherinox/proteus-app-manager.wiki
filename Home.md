@@ -28,7 +28,7 @@ If you wish to add the Zorin repo to your list of sources, the command below wil
 
 <br />
 
-Open `Terminal`` and add the GPG key for the developer to your keyring
+Open `Terminal` and add the GPG key for the developer to your keyring
 ```bash
 wget -qO - https://github.com/Aetherinox.gpg | sudo gpg --dearmor -o /usr/share/keyrings/aetherinox-zorin-apt-repo-archive.gpg
 ```
@@ -47,7 +47,7 @@ Be aware that most packages hosted in this repo are for `amd64`, so your desired
 <br />
 
 ## Using Repo
-Once you have added the repo to your `/etc/apt/sources.list`, execute the command:
+Once you have completed the steps above, we need to tell your machine to update your repos, in Terminal execute:
 ```shell
 sudo apt-get update
 ```
@@ -58,7 +58,18 @@ Your device should get a list of the latest packages available. You can then sea
 grep -h -P -o "^Package: \K.*" /var/lib/apt/lists/*zorin-apt-repo*_Packages | sort -u
 ```
 
-The above command will show you a list of all packages available from our repo.
+The above command will show you a list of all packages available from our repo. As an example, you could see:
+```
+deb-pacman
+github-desktop
+ocs-url
+qubes-gpg-split
+qubes-gpg-split-dbgsym
+qubes-gpg-split-tests
+qubes-thunderbird
+qubes-utils
+zorin-pro-layouts
+```
 
 Install a package by using
 ```shell
