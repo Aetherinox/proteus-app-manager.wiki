@@ -66,37 +66,37 @@ Owners of ZorinOS Pro can also install ArcMenu and utilize both applications, bu
 ### Layouts
 ArcMenu currently provides the following menus
 
-#### Traditional Layouts
+#### Traditional
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/packages/arcmenu/2.png"></p>
 
 <br />
 
-#### Modern Layouts
+#### Modern
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/packages/arcmenu/3.png"></p>
 
 <br />
 
-#### Touch Layouts
+#### Touch
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/packages/arcmenu/4.png"></p>
 
 <br />
 
-#### Simple Layouts
+#### Simple
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/packages/arcmenu/5.png"></p>
 
 <br />
 
-#### Launcher Layouts
+#### Launcher
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/packages/arcmenu/6.png"></p>
 
 <br />
 
-#### Alternative Layouts
+#### Alternative
 
 <p align="center"><img style="width: 30%;text-align: center;" src="images/packages/arcmenu/7.png"></p>
 
