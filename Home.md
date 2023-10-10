@@ -1,6 +1,6 @@
 # Proteus App Manager
 
-![GitHub release](https://img.shields.io/github/v/tag/Aetherinox/proteus-app-manager?logo=GitHub&label=version&color=ba5225) ![GitHub Release Date - Published_At](https://img.shields.io/github/release-date-pre/Aetherinox/proteus-app-manager?color=eb1a58) ![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/proteus-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/proteus-app-manager?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/proteus-app-manager?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20Here%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Download)](https://github.com/Aetherinox/proteus-app-manager/releases/)
+![GitHub release](https://img.shields.io/github/v/tag/Aetherinox/proteus-app-manager?logo=GitHub&label=version&color=ba5225) ![GitHub Release Date - Published_At](https://img.shields.io/github/release-date-pre/Aetherinox/proteus-app-manager?color=eb1a58) ![GitHub all releases](https://img.shields.io/github/downloads/Aetherinox/proteus-app-manager/total) ![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/proteus-app-manager?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/proteus-app-manager?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20Here%20-%20%23f00e7f?logo=Linux&logoColor=FFFFFF&label=Download)](https://github.com/Aetherinox/proteus-app-manager/releases/)
 
 <br />
 <br />
@@ -18,7 +18,7 @@ If you need a one-stop interface for installing your most needed programs, give 
 <br />
 
 # Proteus Apt Repo
-![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/proteus-apt-repo?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/proteus-apt-repo?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20View%20-%20%23f00e7f?logo=Zorin&logoColor=FFFFFF&label=Repo)](https://github.com/Aetherinox/proteus-apt-repo/)
+![GitHub repo size](https://img.shields.io/github/repo-size/Aetherinox/proteus-apt-repo?label=size&color=59702a) ![GitHub last commit (by committer)](https://img.shields.io/github/last-commit/Aetherinox/proteus-apt-repo?color=b43bcc) [![View Apt Repo](https://img.shields.io/badge/Repo%20-%20View%20-%20%23f00e7f?logo=Linux&logoColor=FFFFFF&label=Repo)](https://github.com/Aetherinox/proteus-apt-repo/)
 
 <br />
 <br />
