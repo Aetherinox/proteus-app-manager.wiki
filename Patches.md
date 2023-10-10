@@ -1,12 +1,16 @@
 ## Summary List
-The following patches are included with the ZorinOS App Manager:
+The following patches are included with the Proteus App Manager:
 
 <br />
 
+- [Summary List](#summary-list)
 - [Path in File Explorer](#path-in-file-explorer)
 - [Netplan Config](#netplan-config)
 - [Update Host File](#update-host-file)
 - [Virtualbox Guest Additions Patch](#virtualbox-guest-additions-patch)
+  - [The Problem](#the-problem)
+  - [The Cause](#the-cause)
+  - [The Fix](#the-fix)
 
 <br />
 <br />
@@ -173,7 +177,7 @@ It should be noted that ZorinOS Pro does not have this issue. The VirtualBox Gue
 ### The Fix
 In order to fix the boot time and get clipboard sharing to work, we need to remove the two packages included with ZorinOS Core.
 
-Launch the ZorinOS App Manager from this repo.
+Launch the Proteus App Manager from this repo.
 
 From the list of options available, select `Patch: VBox Additions`
 

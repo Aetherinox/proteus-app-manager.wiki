@@ -1,5 +1,5 @@
 ## Summary List
-The following packages are included with the Zorin App Manager:
+The following packages are included with the Proteus App Manager:
 
 <br />
 
@@ -61,7 +61,7 @@ Looking for alternative layouts for your ZorinOS shell? ArcMenu is a great optio
 
 <p align="center"><img style="width: 75%;text-align: center;" src="images/packages/arcmenu/1.png"></p>
 
-Owners of ZorinOS Pro can also install ArcMenu and utilize both applications, but you should be made aware that it will take a bit of time to modify everything to work great. You will need to shuffle back and forth between configuring the ZorinOS Pro layouts, and ArcMenu. However, you can disable the ZorinOS layouts by installing the Zorin Package Manager in this repo and installing the `Gnome Extension: Core` which includes the `Extension Manager`.
+Owners of ZorinOS Pro can also install ArcMenu and utilize both applications, but you should be made aware that it will take a bit of time to modify everything to work great. You will need to shuffle back and forth between configuring the ZorinOS Pro layouts, and ArcMenu. However, you can disable the ZorinOS layouts by installing the Proteus App Manager in this repo and installing the `Gnome Extension: Core` which includes the `Extension Manager`.
 
 ### Layouts
 ArcMenu currently provides the following menus
@@ -113,7 +113,7 @@ The App Manager includes both `Conky` and `Conky Manager`.
 
 `Conky Manager` is a graphical front-end for managing Conky config files. It provides options to start/stop, browse and edit Conky themes installed on the system. Packages are currently available in Launchpad for Ubuntu and derivatives (Linux Mint, etc).
 
-If installing Conky and Conky Manager via the Zorin App Manager, everything will be configured automatically.
+If installing Conky and Conky Manager via the Proteus App Manager, everything will be configured automatically.
 
 - Installs Conky + Conky Manager
   - <small>(you pick which ones)</small>
