@@ -23,6 +23,15 @@ If you need a one-stop interface for installing your most needed programs, give 
 <br />
 <br />
 
+The `Proteus Apt Repo` is a repository that contains useful packages utilized in the Proteus App Manager. Some of the packages included are more difficult to find but still loved by the community, as well as popular ones. To view the Proteus Apt Repo, click the `View` button above or [click here](https://github.com/Aetherinox/proteus-apt-repo).
+
+<br />
+
+All packages in the repo are automatically updated and the updates are given to the user whenever you utilize `apt update` or `apt-get update`.
+
+<br />
+<br />
+
 ## Add Repo To Sources
 If you wish to add the Proteus repo to your list of sources, the command below will create a new file located at `/etc/apt/sources.list.d/aetherinox-proteus-apt-repo-archive.list`
 
