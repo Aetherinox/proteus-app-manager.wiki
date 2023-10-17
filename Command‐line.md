@@ -17,3 +17,15 @@ This section explains the Proteus command-line in depth, along with a list of av
 | Option | Desc | Options |
 | --- | --- | --- |
 | `--njs-ver` | <br /> Specifies the version of NodeJS to install. <br /> Required when using `-i NodeJS` <br /> <br /> | `16`, `18`, `20` |
+
+<br />
+
+---
+
+<br />
+<br />
+<br />
+<br />
+
+## Footnotes
+[^3]: Only available if using `ZorinOS`
