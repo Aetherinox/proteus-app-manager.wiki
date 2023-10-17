@@ -27,5 +27,5 @@ This section explains the Proteus command-line in depth, along with a list of av
 <br />
 <br />
 
-## Footnotes
+# Footnotes
 [^1]: Only available if using `ZorinOS`
