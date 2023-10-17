@@ -8,7 +8,7 @@ This section explains the Proteus command-line in depth, along with a list of av
 | `-i`, `--install` | Install | <br /> Installs one or multiple apps via command-line instead of launching the gui.<br /><br /> e.g.: `./setup.sh -i curl -i "Github Desktop"`<br /> <br /> |
 | `-n`, `--nullrun` | Dev: Null Run | <br /> Any of the installable applications selected will do a "fake" / null install. No actual install will take place. <br /> <br /> Only works without `-d` <br /> <br />  |
 | `-s`, `--silent` | Silent | <br /> All logging will be disabled <br /> <br /> |
-| `-t`, `--theme [THEME]` | Theme | <br /> Switches the theme that the interface uses. <br /><br />`Adwaita`, `Adwaita-dark`, `HighContrast`, `HighContrastInverse`, `ZorinBlue-Light` [^3], `ZorinBlue-Dark` [^3] <br /> <br /> |
+| `-t`, `--theme [THEME]` | Theme | <br /> Switches the theme that the interface uses. <br /><br />`Adwaita`, `Adwaita-dark`, `HighContrast`, `HighContrastInverse`, `ZorinBlue-Light` [^3], `ZorinBlue-Dark` [^1] <br /> <br /> |
 | `-v`, `--version` | Version | <br /> Version information <br /> <br />  |
 
 <br />
@@ -28,4 +28,4 @@ This section explains the Proteus command-line in depth, along with a list of av
 <br />
 
 ## Footnotes
-[^3]: Only available if using `ZorinOS`
+[^1]: Only available if using `ZorinOS`
