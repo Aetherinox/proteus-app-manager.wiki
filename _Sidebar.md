@@ -1,2 +1,3 @@
 - [Proteus Apt Repo](https://github.com/Aetherinox/proteus-apt-repo)
+- [Proteus Git App](https://github.com/Aetherinox/proteus-git)
 - [Download ZorinOS](https://zorin.com/os/download/)
