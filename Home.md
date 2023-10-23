@@ -31,6 +31,18 @@ If you need a one-stop interface for installing your most needed programs, give 
 </div>
 
 <br />
+
+<div align="center">
+
+| Codename | Last Update |
+| --- | --- |
+| Focal | ![Focal](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAetherinox%2Fproteus-apt-repo%2Fmain%2F.app%2Ffocal.json&query=last_update&style=for-the-badge&label=last%20update&color=e65a0b)  |
+| Jammy | ![Jammy](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAetherinox%2Fproteus-apt-repo%2Fmain%2F.app%2Fjammy.json&query=last_update&style=for-the-badge&label=last%20update&color=0b7ae6 )  |
+| Lunar | ![Lunar](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FAetherinox%2Fproteus-apt-repo%2Fmain%2F.app%2Flunar.json&query=last_update&style=for-the-badge&label=last%20update&color=e60b51)  |
+
+</div>
+
+<br />
 <br />
 
 The `Proteus Apt Repo` is a Ubuntu and ZorinOS repository that contains useful packages utilized in the Proteus App Manager. Some of the packages included are more difficult to find but still loved by the community, as well as popular ones. To view the Proteus Apt Repo, [click here](https://github.com/Aetherinox/proteus-apt-repo).
